@@ -1,0 +1,37 @@
+{
+  "method": "shaken",
+  "ingredients": [
+    {
+      "name": "blanco tequila",
+      "ml": 50,
+      "abv": 40,
+      "sweet": 1,
+      "sour": 0,
+      "bitter": 1
+    },
+    {
+      "name": "orange liqueur",
+      "ml": 20,
+      "abv": 30,
+      "sweet": 8,
+      "sour": 1,
+      "bitter": 2
+    },
+    {
+      "name": "lime juice",
+      "ml": 25,
+      "abv": 0,
+      "sweet": 1,
+      "sour": 9,
+      "bitter": 0
+    },
+    {
+      "name": "agave syrup",
+      "ml": 5,
+      "abv": 0,
+      "sweet": 10,
+      "sour": 0,
+      "bitter": 0
+    }
+  ]
+}
